@@ -1,11 +1,11 @@
 module github.com/chainifynet/aws-encryption-sdk-go/example/mrkAwareKmsProvider
 
-go 1.24
+go 1.25
 
 require github.com/controlplane-com/aws-encryption-sdk-go v0.5.2
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.50.0 // indirect
+	github.com/aws/aws-sdk-go-v2 v1.51.1 // indirect
 	github.com/aws/aws-sdk-go-v2/config v1.34.0 // indirect
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.0 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.14 // indirect
@@ -19,7 +19,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.0 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.0 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sts v1.57.0 // indirect
-	github.com/aws/smithy-go v1.30.1 // indirect
+	github.com/aws/smithy-go v1.31.2 // indirect
 	golang.org/x/crypto v0.29.0 // indirect
 )
 
