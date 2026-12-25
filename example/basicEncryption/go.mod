@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.17 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.17 // indirect
 	github.com/aws/aws-sdk-go-v2/service/kms v1.65.0 // indirect
-	github.com/aws/smithy-go v1.31.2 // indirect
+	github.com/aws/smithy-go v1.32.0 // indirect
 	golang.org/x/crypto v0.29.0 // indirect
 )
 
